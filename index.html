@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600&family=Noto+Serif+KR:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
 
-  <!-- Pretendard Variable: footer brand font matched to simpleandunique.smplnq88.chatgpt.site -->   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />   <style>
+  <!-- Inter: footer brand font -->   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@700;800&display=swap" />   <style>
     :root {
       --bg-primary: #FAF8F5;
       --bg-secondary: #F2EEE8;
@@ -27,7 +27,7 @@
       --font-serif-en: 'Playfair Display', Georgia, serif;
       --font-serif-kr: 'Noto Serif KR', serif;
       --font-sans: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
-      --font-brand-clean: 'Pretendard Variable', Pretendard, 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-brand-clean: 'Inter', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
       --max-width: 1240px;
       --transition: all 0.32s cubic-bezier(0.22, 1, 0.36, 1);
     }
@@ -173,7 +173,7 @@
     /* ================= HERO ================= */
     .hero {
       position: relative;
-      padding: 54px 0 58px;
+      padding: 40px 0 44px;
       border-bottom: 1px solid var(--border);
       background: radial-gradient(circle at 82% 28%, rgba(125, 68, 140, 0.08), transparent 46%),
                   radial-gradient(circle at 12% 80%, rgba(140, 109, 83, 0.08), transparent 42%);
@@ -200,10 +200,10 @@
       font-family: var(--font-serif-en);
       font-size: clamp(3.05rem, 5.7vw, 5.25rem);
       font-weight: 400;
-      line-height: 1.2;
-      margin-bottom: 18px;
+      line-height: 1.42;
+      margin-bottom: 28px;
       letter-spacing: -0.015em;
-      min-height: 2.44em;
+      min-height: 2.9em;
     }
 
     .hero-en-title .line-second {
@@ -232,24 +232,24 @@
       font-family: var(--font-serif-kr);
       font-size: clamp(1.4rem, 2.15vw, 1.8rem);
       font-weight: 500;
-      line-height: 1.6;
-      margin-bottom: 10px;
+      line-height: 1.95;
+      margin-bottom: 22px;
       color: var(--text-primary);
     }
 
     .hero-desc {
       color: var(--text-secondary);
       font-size: 1.02rem;
-      line-height: 1.85;
+      line-height: 2.15;
       max-width: 520px;
-      margin-bottom: 16px;
+      margin-bottom: 26px;
     }
 
     .hero-hashtags {
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
-      margin-bottom: 24px;
+      margin-bottom: 36px;
     }
 
     .hero-hashtags span {
@@ -666,7 +666,7 @@
     .footer-giant-brand {
       font-family: var(--font-brand-clean);
       font-size: clamp(1.85rem, 5.4vw, 4.4rem);
-      font-weight: 500;
+      font-weight: 800;
       line-height: 1.2;
       letter-spacing: -0.03em;
       color: #FFFFFF;
@@ -682,8 +682,8 @@
     }
 
     .footer-giant-amp {
-      font-weight: 400;
-      color: #E2B8F0; font-weight: 500;
+      font-weight: 800;
+      color: #E2B8F0;
       padding: 0 4px;
     }
 
@@ -805,7 +805,7 @@
       color: var(--purple-point);
     }
 
-    @media (max-width: 860px) { .hero-en-title { font-size: clamp(2.7rem, 12vw, 3.9rem); line-height: 1.18; } .hero-kr-title { font-size: clamp(1.35rem, 5.6vw, 1.65rem); line-height: 1.55; } .hero-desc { font-size: 0.98rem; line-height: 1.8; }
+    @media (max-width: 860px) { .hero-en-title { font-size: clamp(2.7rem, 12vw, 3.9rem); line-height: 1.34; } .hero-kr-title { font-size: clamp(1.35rem, 5.6vw, 1.65rem); line-height: 1.85; } .hero-desc { font-size: 0.98rem; line-height: 2.05; }
       .hero-grid {
         grid-template-columns: 1fr;
         gap: 32px;
