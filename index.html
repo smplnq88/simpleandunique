@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600&family=Noto+Serif+KR:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
 
-  <style>
+  <!-- Pretendard Variable: footer brand font matched to simpleandunique.smplnq88.chatgpt.site -->   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />   <style>
     :root {
       --bg-primary: #FAF8F5;
       --bg-secondary: #F2EEE8;
@@ -27,7 +27,7 @@
       --font-serif-en: 'Playfair Display', Georgia, serif;
       --font-serif-kr: 'Noto Serif KR', serif;
       --font-sans: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
-      --font-brand-clean: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-brand-clean: 'Pretendard Variable', Pretendard, 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
       --max-width: 1240px;
       --transition: all 0.32s cubic-bezier(0.22, 1, 0.36, 1);
     }
@@ -198,12 +198,12 @@
     /* 영문 메인 문구: 존재감 있게 키움 */
     .hero-en-title {
       font-family: var(--font-serif-en);
-      font-size: clamp(2.65rem, 4.9vw, 4.35rem);
+      font-size: clamp(3.05rem, 5.7vw, 5.25rem);
       font-weight: 400;
-      line-height: 1.1;
+      line-height: 1.2;
       margin-bottom: 18px;
       letter-spacing: -0.015em;
-      min-height: 2.2em;
+      min-height: 2.44em;
     }
 
     .hero-en-title .line-second {
@@ -230,18 +230,18 @@
     /* 한글 문구: 메인 문구 대비 한층 차분하고 절제된 크기로 조정 */
     .hero-kr-title {
       font-family: var(--font-serif-kr);
-      font-size: clamp(1.12rem, 1.65vw, 1.38rem);
+      font-size: clamp(1.4rem, 2.15vw, 1.8rem);
       font-weight: 500;
-      line-height: 1.42;
+      line-height: 1.6;
       margin-bottom: 10px;
       color: var(--text-primary);
     }
 
     .hero-desc {
       color: var(--text-secondary);
-      font-size: 0.88rem;
-      line-height: 1.65;
-      max-width: 450px;
+      font-size: 1.02rem;
+      line-height: 1.85;
+      max-width: 520px;
       margin-bottom: 16px;
     }
 
@@ -309,7 +309,7 @@
       position: relative;
       border-radius: 22px;
       overflow: hidden;
-      aspect-ratio: 4 / 4.4;
+      aspect-ratio: 4 / 5;
       width: 100%;
       background: var(--bg-secondary);
       border: 1px solid rgba(255, 255, 255, 0.85);
@@ -329,13 +329,13 @@
     .hero-3d-frame img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
+      object-fit: contain; background: var(--bg-secondary);
       display: block;
       transition: transform 0.6s ease;
     }
 
     .hero-3d-frame:hover img {
-      transform: scale(1.04);
+      transform: scale(1.01);
     }
 
     .hero-3d-glare {
@@ -667,8 +667,8 @@
       font-family: var(--font-brand-clean);
       font-size: clamp(1.85rem, 5.4vw, 4.4rem);
       font-weight: 500;
-      line-height: 1.1;
-      letter-spacing: 0.14em;
+      line-height: 1.2;
+      letter-spacing: -0.03em;
       color: #FFFFFF;
       text-align: center;
       padding: 30px 0 26px;
@@ -683,7 +683,7 @@
 
     .footer-giant-amp {
       font-weight: 400;
-      color: #E2B8F0;
+      color: #E2B8F0; font-weight: 500;
       padding: 0 4px;
     }
 
@@ -805,7 +805,7 @@
       color: var(--purple-point);
     }
 
-    @media (max-width: 860px) {
+    @media (max-width: 860px) { .hero-en-title { font-size: clamp(2.7rem, 12vw, 3.9rem); line-height: 1.18; } .hero-kr-title { font-size: clamp(1.35rem, 5.6vw, 1.65rem); line-height: 1.55; } .hero-desc { font-size: 0.98rem; line-height: 1.8; }
       .hero-grid {
         grid-template-columns: 1fr;
         gap: 32px;
@@ -814,7 +814,7 @@
         display: none;
       }
       .hero-3d-frame {
-        aspect-ratio: 4 / 3;
+        aspect-ratio: 4 / 5;
       }
     }
   </style>
@@ -863,7 +863,7 @@
 
       <div class="hero-visual-stage">
         <div class="hero-3d-frame" id="hero3dFrame">
-          <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1100&q=85" alt="햇살이 드는 침실, 원목 협탁 위 조명과 꽃, 책이 놓인 따뜻한 무드" />
+          <img src="images/활 플로어 장스탠드.jpg" alt="활 모양 플로어 장스탠드가 놓인 따뜻한 거실 무드" />
           <div class="hero-3d-glare"></div>
           <div class="hero-floating-badge">
             <div>
