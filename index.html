@@ -1149,7 +1149,7 @@
         space: 'living',
         badge: 'INSTAGRAM · 02 ↗',
         meta: 'LIVING / FLEXIBLE STORAGE',
-        name: '길이조절 조립책장',
+        hidden: true, name: '길이조절 조립책장', // 품절로 임시 숨김 (복원 시 hidden: true, 삭제)
         desc: '공간의 너비에 맞춰 유연하게 배치할 수 있는 모듈형 수납 책장입니다.',
         image: 'images/길이조절 조립책장.jpg',
         coupangUrl: 'https://www.coupang.com/vp/products/9063891449?itemId=26613922417&vendorItemId=95821900317',
@@ -1197,8 +1197,8 @@
 
     function renderProducts(filter = 'all') {
       const filtered = filter === 'all'
-        ? PRODUCTS
-        : PRODUCTS.filter(item => item.space === filter);
+        ? PRODUCTS.filter(item => !item.hidden)
+        : PRODUCTS.filter(item => item.space === filter && !item.hidden);
 
       productGrid.innerHTML = filtered.map(item => `
         <article class="product-card" data-id="${item.id}">
